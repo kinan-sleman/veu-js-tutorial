@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 Not Found</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+
+<body>
+    <div id="app">
+        <span>{{emoji}}</span>
+        <h1>{{status_code}}</h1>
+        <p>{{status_message}}</p>
+        <a href="http://www.scrimba.com" target="_blank">
+            {{button_text}}
+        </a>
+    </div>
+    <script>
+        const { createApp, ref } = Vue
+        createApp({
+            setup() {
+                const emoji = ref('🤔')
+                const status_code = ref('404')
+                const status_message = ref('The page you are looking for does not exist.')
+                const button_text = ref('Go Back To Safety')
+                return { emoji, status_code, status_message, button_text }
+            }
+        }).mount('#app')
+    </script>
+</body>
+
+</html>
